@@ -1851,10 +1851,8 @@ int main()
     return 0;
 }
 
-### Output Unguided 3 :
 
-
-##### Output 1
+##### Output soal 1 :
 
 contoh :
 ![Screenshot Output soal 1] (https://github.com/ragaprasetyo7-arch/109082500028_Raga-Prasetyo_2/blob/main/Modul%2013/output/soal%201.png)
@@ -2304,7 +2302,6 @@ int main()
     return 0;
 }
 
-### Output soal 2:
 
 
 ##### Output soal 2
