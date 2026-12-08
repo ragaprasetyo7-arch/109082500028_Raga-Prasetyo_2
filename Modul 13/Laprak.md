@@ -1040,6 +1040,12 @@ int main()
 penjelasan singkat main.cpp
 Kode `main.cpp` tersebut merupakan program utama yang digunakan untuk menguji implementasi Multi Linked List pada sistem pengelolaan menu restoran. Program diawali dengan membuat dan menginisialisasi list induk, kemudian menambahkan tiga kategori makanan, yaitu Makanan Berat, Minuman, dan Dessert menggunakan operasi `insertFirstParent()`, `insertAfterParent()`, dan `insertLastParent()`. Selanjutnya, setiap kategori diisi dengan data makanan atau minuman sebagai node anak melalui operasi penambahan pada posisi awal dan akhir list anak. Program kemudian menampilkan seluruh struktur menu menggunakan fungsi `printstrukturMLL()` serta menguji proses pencarian kategori dan makanan berdasarkan ID melalui fungsi `findParentByID()` dan `findChildByID()`. Setelah itu, dilakukan pengujian pembaruan data kategori dan menu menggunakan fungsi `updateDataParentByID()` dan `updateDataChildByID()`. Program juga menguji proses penghapusan data anak dan induk menggunakan fungsi `deleteFirstChild()` dan `deleteLastParent()`, kemudian menampilkan kembali struktur menu untuk melihat perubahan yang terjadi. Pada bagian akhir, fungsi `hapusListInduk()` digunakan untuk menghapus seluruh node induk beserta node anak yang terhubung agar memori yang digunakan dapat dibersihkan. Dengan demikian, program utama ini menunjukkan penerapan berbagai operasi Multi Linked List dalam pengelolaan data menu restoran secara terstruktur dan dinamis.
 
+
+##### Output guided
+
+contoh :
+![Screenshot Output guided (https://github.com/ragaprasetyo7-arch/109082500028_Raga-Prasetyo_2/blob/main/Modul%2013/output/guided1.png) (https://github.com/ragaprasetyo7-arch/109082500028_Raga-Prasetyo_2/blob/main/Modul%2013/output/guided1.2.png) (https://github.com/ragaprasetyo7-arch/109082500028_Raga-Prasetyo_2/blob/main/Modul%2013/output/guided%201.3.png)
+
 ## Unguided
 
 ### 1. ADT Multi Linked List
@@ -1138,18 +1144,11 @@ void delAll(listinduk &L);
 
 #endif
 
-### Output Unguided 1 :
-
-##### Output 1
-
-contoh :
-![Screenshot Output Unguided 1_1]
-
 
 penjelasan mll.h
 Kode `MULTILIST.h` tersebut merupakan file header yang digunakan untuk mendefinisikan struktur data dan deklarasi fungsi pada implementasi Multi Linked List. Struktur ini menggunakan tipe data `infotypeinduk` dan `infotypeanak` yang bertipe integer untuk menyimpan informasi pada node induk dan node anak. Node induk (`elemen_list_induk`) memiliki atribut `info`, pointer `next` dan `prev`, serta `lanak` yang berfungsi menyimpan daftar node anak. Sementara itu, node anak (`elemen_list_anak`) memiliki atribut `info` serta pointer `next` dan `prev` untuk menghubungkan setiap elemen dalam list anak. Struktur `listinduk` dan `listanak` masing-masing digunakan untuk mengelola kumpulan node induk dan node anak dengan menyimpan pointer `first` dan `last`. File header ini juga mendeklarasikan berbagai fungsi untuk memeriksa kondisi list, membuat list, melakukan alokasi dan dealokasi memori, mencari elemen, memeriksa keberadaan node, serta mengetahui posisi elemen sebelum node tertentu. Selain itu, terdapat fungsi insert dan delete untuk menambahkan maupun menghapus elemen pada posisi awal, akhir, atau setelah node tertentu, baik pada list induk maupun list anak. Fungsi `printInfo()` dan `printInfoAnak()` digunakan untuk menampilkan isi list, sedangkan `nbList()` dan `nbListAnak()` digunakan untuk menghitung jumlah elemen. Dengan struktur dan deklarasi tersebut, Multi Linked List dapat digunakan untuk mengelola data induk dan anak secara terorganisir melalui hubungan antar-node yang fleksibel.
 
-### 2. bst.cpp
+### 2. mll.cpp
 ```C++
 source code mll.cpp
 ```
@@ -1858,7 +1857,7 @@ int main()
 ##### Output 1
 
 contoh :
-![Screenshot Output Unguided 3_1] (https://github.com/ragaprasetyo7-arch/109082500028_Raga-Prasetyo_2/blob/main/Pertemuan2_Modul5/Output-Unguided2-1.png)
+![Screenshot Output soal 1] (https://github.com/ragaprasetyo7-arch/109082500028_Raga-Prasetyo_2/blob/main/Modul%2013/output/soal%201.png)
 
 penjelasan main.cpp
 ### Penjelasan main.cpp
@@ -2311,7 +2310,8 @@ int main()
 ##### Output soal 2
 
 contoh :
-![Screenshot Output soal 2 (://github.com/ragaprasetyo7-arch/109082500028_Raga-Prasetyo_2/blob/main/Pertemuan2_Modul5/Output-Unguided2-1.png)
+![Screenshot Output soal 2 (https://github.com/ragaprasetyo7-arch/109082500028_Raga-Prasetyo_2/blob/main/Modul%2013/output/soal%202.1.png) (https://github.com/ragaprasetyo7-arch/109082500028_Raga-Prasetyo_2/blob/main/Modul%2013/output/soal%202.2.png) (https://github.com/ragaprasetyo7-arch/109082500028_Raga-Prasetyo_2/blob/main/Modul%2013/output/soal%202.3.png)
+
 
 penjelasan main.cpp
 ### Penjelasan main.cpp
