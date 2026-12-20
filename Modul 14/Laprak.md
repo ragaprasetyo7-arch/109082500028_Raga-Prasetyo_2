@@ -754,7 +754,7 @@ int main()
 ##### Output 1
 
 contoh :
-![Screenshot Output Unguided 3_1] (https://github.com/ragaprasetyo7-arch/109082500028_Raga-Prasetyo_2/blob/main/Pertemuan2_Modul5/Output-Unguided2-1.png)
+![Screenshot Output Unguided] (https://github.com/ragaprasetyo7-arch/109082500028_Raga-Prasetyo_2/blob/main/Modul%2014/Unguided/unguided.png)
 
 penjelasan unguided 3
 File main.cpp merupakan program utama yang digunakan untuk menguji hasil implementasi ADT Graph yang telah dibuat pada file graph.h dan graph.cpp. Program diawali dengan membuat variabel Graph dan memanggil prosedur CreateGraph untuk menginisialisasi Graph kosong. Selanjutnya, program menambahkan enam node, yaitu A, B, C, D, E, dan F menggunakan prosedur InsertNode. Setelah seluruh node berhasil ditambahkan, program menghubungkan node-node tersebut menggunakan prosedur ConnectNode berdasarkan alamat node yang diperoleh melalui fungsi FindNode. Selanjutnya, program menampilkan hubungan antar-node menggunakan PrintInfoGraph dalam bentuk Adjacency List. Pada bagian akhir, program melakukan pengujian traversal menggunakan metode DFS dan BFS dengan memulai penelusuran dari node A. Melalui program ini, dapat diketahui bahwa implementasi ADT Graph berhasil digunakan untuk menyimpan node, membentuk hubungan antar-node, serta melakukan penelusuran Graph menggunakan dua metode yang berbeda.
