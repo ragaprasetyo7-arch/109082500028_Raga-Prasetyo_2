@@ -406,6 +406,15 @@ int main()
 penjelasan singkat main.cpp
 File main.cpp merupakan program utama yang digunakan untuk menjalankan implementasi struktur data Graph berdasarkan fungsi-fungsi yang telah dideklarasikan pada graph.h. Program diawali dengan membuat variabel Graph bernama G, kemudian menginisialisasinya menggunakan fungsi CreateGraph(). Selanjutnya, dilakukan penambahan enam node, yaitu A, B, C, D, E, dan F menggunakan fungsi InsertNode(). Setelah seluruh node berhasil dimasukkan, program menghubungkan node-node tersebut menggunakan fungsi ConnectNode(), dengan total tujuh hubungan antar-node, yaitu A-B, A-D, B-C, D-C, C-E, C-F, dan E-F. Tahap berikutnya adalah menampilkan hasil pembentukan Graph menggunakan fungsi PrintInfoGraph(), sehingga setiap node beserta hubungan yang dimilikinya dapat ditampilkan dalam bentuk Adjacency List. Program kemudian diakhiri dengan perintah return 0 yang menandakan bahwa program telah selesai dijalankan. Dengan demikian, file main.cpp berfungsi sebagai program pengujian untuk memastikan proses pembuatan Graph, penambahan node, pembentukan edge, dan penampilan Adjacency List dapat dijalankan sesuai dengan implementasi yang telah dibuat.
 
+### Output Guided :
+
+
+##### Output 
+
+contoh :
+![Screenshot Output Guided] (https://github.com/ragaprasetyo7-arch/109082500028_Raga-Prasetyo_2/blob/main/Modul%2014/Guided/guided.png)
+
+
 ## Unguided
 
 ### 1. ADT GRAPH TIDAK BERARAH
@@ -739,7 +748,7 @@ int main()
 }
 
 
-### Output Unguided 3 :
+### Output Unguided :
 
 
 ##### Output 1
